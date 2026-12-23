@@ -43,4 +43,4 @@ protobuf==3.20.3
 h5py==3.16.0
 
 # Network
-requests==2.32.5
+requests==2.33.0
